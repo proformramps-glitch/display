@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FocusFlow</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>FocusFlow</h1>
+        <p>Plan your day with lightweight task tracking.</p>
+      </header>
+
+      <form id="task-form" class="task-form">
+        <label for="task-input" class="sr-only">New task</label>
+        <input id="task-input" name="task" type="text" placeholder="What do you need to do?" maxlength="120" required />
+        <button type="submit">Add</button>
+      </form>
+
+      <section class="toolbar">
+        <div class="filters" role="radiogroup" aria-label="Task filters">
+          <button class="filter active" data-filter="all" type="button">All</button>
+          <button class="filter" data-filter="open" type="button">Open</button>
+          <button class="filter" data-filter="done" type="button">Done</button>
+        </div>
+        <button id="clear-done" type="button" class="ghost">Clear done</button>
+      </section>
+
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+      <p id="summary" class="summary"></p>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
